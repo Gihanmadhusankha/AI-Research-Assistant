@@ -1,0 +1,19 @@
+# AI Frameworks
+langchain
+langchain-groq
+langgraph
+langchain-community
+
+# Tools & APIs
+tavily-python
+
+# Web Framework
+fastapi
+uvicorn
+
+# Environment Variables Management
+python-dotenv
+
+# Utilities
+typing-extensions
+pydantic
